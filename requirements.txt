@@ -1,0 +1,6 @@
+autogen-agentchat
+autogen-ext[ollama]
+chromadb
+sentence-transformers
+streamlit
+fastapi
